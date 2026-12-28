@@ -26,6 +26,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement cosine similarity from scratch with NumPy. Covers dot products, Euclidean norms and zero-vector handling, with tests in the browser. |
 | [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
 | [Linear Layer Forward](https://www.tensortonic.com/problems/linear-layer-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a dense linear layer forward pass by multiplying inputs by weights and adding a bias vector. |
+| [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/1142041493?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
