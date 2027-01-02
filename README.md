@@ -34,6 +34,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [RNN Step Forward (Tanh Cell)](https://www.tensortonic.com/problems/rnn-step-forward?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement one vanilla RNN timestep with affine input and recurrent transforms followed by tanh activation. |
 | [Sample Variance & Standard Deviation](https://www.tensortonic.com/problems/sample-var-std?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute sample variance and standard deviation with Bessel's correction from a numeric collection. |
 | [Implement Sigmoid in NumPy](https://www.tensortonic.com/problems/sigmoid-numpy?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement a vectorized sigmoid activation in NumPy for scalars, lists, vectors, and matrices, including large positive and negative inputs. |
+| [Write the Symmetric Contrastive Loss](https://www.tensortonic.com/projects/tiny-clip/clip-contrastive-loss?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 | [Build the Scaled Similarity Matrix](https://www.tensortonic.com/projects/tiny-clip/clip-similarity-matrix?utm_source=github&utm_medium=community&utm_campaign=solutions) |  |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/1142041493?utm_source=github&utm_medium=community&utm_campaign=solutions)
